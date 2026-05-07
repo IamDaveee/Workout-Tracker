@@ -1,0 +1,8 @@
+@import url('login.css');
+
+/* Small register-specific tweaks can go here. We import `login.css` first
+    so all shared styles apply correctly. */
+
+/* Example tweak: slightly wider card for register (more fields) */
+#form-container{ max-width: 640px; }
+
