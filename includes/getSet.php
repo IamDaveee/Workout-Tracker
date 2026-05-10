@@ -1,8 +1,15 @@
 <?php
+
+/*
+ |---------------------------------|
+ | SAME LOGIC AS getpreset.inc.php |
+ |---------------------------------|
+*/
+
 require_once("dbh.inc.php");
 header("Content-Type: application/json");
 
-$input = json_decode(file_get_contents("php://input"), true);
+$input = json_decode(file_get_contents("php://input"), true); //line 170
 
 $exercise_id=$input["exercise_id"];
 $template_index=$input["template_index"];
@@ -23,7 +30,7 @@ function get_template_data($pdo, $exercise_id, $template_index){
         "display_name" => $row["display_name"],
         "number_of_sets" => $row["number_of_sets"]
     ];
-    echo json_encode($response);
+    echo json_encode($response); //line 179
 }
 
 get_template_data($pdo, $exercise_id, $template_index);
